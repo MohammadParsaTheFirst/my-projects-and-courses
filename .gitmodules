@@ -1,0 +1,27 @@
+[submodule "Compressed-sensing-course"]
+	path = Compressed-sensing-course
+	url = https://github.com/MohammadParsaTheFirst/Compressed-sensing-course.git
+[submodule "Deep-generative-models-course"]
+	path = Deep-generative-models-course
+	url = https://github.com/MohammadParsaTheFirst/Deep-generative-models-course.git
+[submodule "Deep-learning-course"]
+	path = Deep-learning-course
+	url = https://github.com/MohammadParsaTheFirst/Deep-learning-course.git
+[submodule "Deep-reinforcement-learning-course"]
+	path = Deep-reinforcement-learning-course
+	url = https://github.com/MohammadParsaTheFirst/Deep-reinforcement-learning-course.git
+[submodule "Digital-Signal-Processing-Lab"]
+	path = Digital-Signal-Processing-Lab
+	url = https://github.com/MohammadParsaTheFirst/Digital-Signal-Processing-Lab.git
+[submodule "Graph-signal-processing-course"]
+	path = Graph-signal-processing-course
+	url = https://github.com/MohammadParsaTheFirst/Graph-signal-processing-course.git
+[submodule "High-dimensional-probability-analysis-course"]
+	path = High-dimensional-probability-analysis-course
+	url = https://github.com/MohammadParsaTheFirst/High-dimensional-probability-analysis-course.git
+[submodule "Information-theory-statistics-learning-course"]
+	path = Information-theory-statistics-learning-course
+	url = https://github.com/MohammadParsaTheFirst/Information-theory-statistics-learning-course.git
+[submodule "machine-learning-course"]
+	path = machine-learning-course
+	url = https://github.com/MohammadParsaTheFirst/machine-learning-course.git
